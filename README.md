@@ -166,7 +166,7 @@ The repository includes a recorded demonstration in the **v1 / Demo-Run release*
 <!-- Replace VIDEO_ASSET_FILENAME.mp4 with the exact .mp4 filename uploaded to the v1 release. -->
 
 <video controls width="900">
-  <source src="https://github.com/AnarvaKamdar1/Data-Pulse/releases/download/v1/demo.mp4" type="video/mp4">
+  <source src="https://github.com/AnarvaKamdar1/Data-Pulse/demo.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
